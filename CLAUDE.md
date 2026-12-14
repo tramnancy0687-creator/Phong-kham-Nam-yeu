@@ -45,6 +45,7 @@ Hệ thống web quản lý phòng khám nha khoa **Phòng khám Nấm yêu**, x
 ## Tài liệu tham khảo
 
 - Kiến trúc: `.claude/docs/architecture/overview.md`.
+- Quy trình tạo web (checklist các bước, kinh nghiệm): `.claude/docs/conventions/quy-trinh-tao-web.md`.
 
 - Use case: `.claude/docs/requirements/use-case.md`, `use-case.puml`.
 - Sơ đồ màn hình: `.claude/docs/ui-ux/man-hinh-tong-quan.drawio` (mở bằng extension Draw.io Integration).

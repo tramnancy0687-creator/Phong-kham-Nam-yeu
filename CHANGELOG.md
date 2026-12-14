@@ -2,6 +2,10 @@
 
 Ghi mới nhất lên trên. Mỗi lần sửa web app: thêm một mục ngắn — **ngày, đã làm gì, file chính, việc còn dở**.
 
+## 2026-12-14 — tài liệu quy trình
+
+- `.claude/docs/conventions/quy-trinh-tao-web.md`: checklist 8 bước tạo web (yêu cầu → DB → backend → frontend → Git/tài liệu → deploy → bảo trì) + kinh nghiệm rút ra. Thêm liên kết trong `CLAUDE.md`.
+
 ## 2026-11-25 — request mẫu cho API
 
 - `.claude/docs/api/phong-kham.http`: ~30 request mẫu theo nhóm use case (chạy bằng extension REST Client), chuyển online/local bằng biến `@base`.
